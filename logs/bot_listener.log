@@ -1,0 +1,252 @@
+﻿[2026-10-22 10:26:04] Launcher aktif. PHP: C:\laragon\bin\php\php-8.4.12-nts-Win32-vs17-x64\php.exe
+[2026-10-22 10:26:04] MySQL lokal tersedia. Memulai listener Telegram.
+[2026-10-22 10:26:04] Menjalankan bot_listener.php.
+[2026-10-22 10:26:04] Bot listener aktif.
+[2026-10-22 10:26:04] Kirim /registrasi untuk memulai; /start juga tersedia.
+[2026-10-22 10:26:04] Tekan Ctrl+C untuk menghentikan bot.
+[2026-10-22 10:27:14] Update 135909477 selesai diproses.
+[2026-10-22 10:49:03] Launcher aktif. PHP: C:\laragon\bin\php\php-8.4.12-nts-Win32-vs17-x64\php.exe
+[2026-10-22 10:49:03] MySQL lokal tersedia. Memulai listener Telegram.
+[2026-10-22 10:49:03] Menjalankan bot_listener.php.
+[2026-10-22 10:49:04] Bot listener aktif.
+[2026-10-22 10:49:04] Kirim /registrasi untuk memulai; /start juga tersedia.
+[2026-10-22 10:49:04] Tekan Ctrl+C untuk menghentikan bot.
+[2026-10-22 10:49:04] Telegram API: Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+[2026-10-22 10:49:04] Kemungkinan ada listener lain yang memakai getUpdates. Hentikan proses ganda.
+[2026-10-22 10:49:04] bot_listener.php berhenti dengan exit code 20.
+[2026-10-22 10:49:04] Listener dihentikan karena Telegram melaporkan Conflict. Pastikan hanya satu listener menggunakan getUpdates.
+[2026-10-22 10:49:49] Launcher aktif. PHP: C:\laragon\bin\php\php-8.4.12-nts-Win32-vs17-x64\php.exe
+[2026-10-22 10:49:49] MySQL lokal tersedia. Memulai listener Telegram.
+[2026-10-22 10:49:49] Menjalankan bot_listener.php.
+[2026-10-22 10:49:49] Bot listener aktif.
+[2026-10-22 10:49:49] Kirim /registrasi untuk memulai; /start juga tersedia.
+[2026-10-22 10:49:49] Tekan Ctrl+C untuk menghentikan bot.
+[2026-10-22 10:49:50] Telegram API: Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+[2026-10-22 10:49:50] Kemungkinan ada listener lain yang memakai getUpdates. Hentikan proses ganda.
+[2026-10-22 10:49:50] bot_listener.php berhenti dengan exit code 20.
+[2026-10-22 10:49:50] Listener dihentikan karena Telegram melaporkan Conflict. Pastikan hanya satu listener menggunakan getUpdates.
+[2026-10-22 10:49:51] Launcher aktif. PHP: C:\laragon\bin\php\php-8.4.12-nts-Win32-vs17-x64\php.exe
+[2026-10-22 10:49:51] MySQL lokal tersedia. Memulai listener Telegram.
+[2026-10-22 10:49:51] Menjalankan bot_listener.php.
+[2026-10-22 10:49:51] Bot listener aktif.
+[2026-10-22 10:49:51] Kirim /registrasi untuk memulai; /start juga tersedia.
+[2026-10-22 10:49:51] Tekan Ctrl+C untuk menghentikan bot.
+[2026-10-22 10:49:55] Telegram API: Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+[2026-10-22 10:49:55] Kemungkinan ada listener lain yang memakai getUpdates. Hentikan proses ganda.
+[2026-10-22 10:49:55] bot_listener.php berhenti dengan exit code 20.
+[2026-10-22 10:49:55] Listener dihentikan karena Telegram melaporkan Conflict. Pastikan hanya satu listener menggunakan getUpdates.
+[2026-10-22 10:55:00] Launcher aktif. PHP: C:\laragon\bin\php\php-8.4.12-nts-Win32-vs17-x64\php.exe
+[2026-10-22 10:55:00] MySQL lokal tersedia. Memulai listener Telegram.
+[2026-10-22 10:55:00] Menjalankan bot_listener.php.
+[2026-10-22 10:55:00] Bot listener aktif.
+[2026-10-22 10:55:00] Kirim /registrasi untuk memulai; /start juga tersedia.
+[2026-10-22 10:55:00] Tekan Ctrl+C untuk menghentikan bot.
+[2026-10-22 10:56:18] Launcher aktif. PHP: C:\laragon\bin\php\php-8.4.12-nts-Win32-vs17-x64\php.exe
+[2026-10-22 10:56:18] MySQL lokal tersedia. Memulai listener Telegram.
+[2026-10-22 10:56:18] Menjalankan bot_listener.php.
+[2026-10-22 10:56:18] Bot listener aktif.
+[2026-10-22 10:56:18] Kirim /registrasi untuk memulai; /start juga tersedia.
+[2026-10-22 10:56:18] Tekan Ctrl+C untuk menghentikan bot.
+[2026-10-22 10:56:35] Update 135909478 selesai diproses.
+[2026-10-22 11:00:47] Update 135909479 selesai diproses.
+[2026-10-22 11:00:57] Update 135909480 selesai diproses.
+[2026-10-22 11:08:04] Update 135909481 selesai diproses.
+[2026-10-22 11:18:04] Launcher aktif. PHP: C:\laragon\bin\php\php-8.4.12-nts-Win32-vs17-x64\php.exe
+[2026-10-22 11:18:04] MySQL lokal tersedia. Memulai listener Telegram.
+[2026-10-22 11:18:04] Menjalankan bot_listener.php.
+[2026-10-22 11:18:04] Bot listener aktif.
+[2026-10-22 11:18:04] Kirim /registrasi untuk mendaftarkan NIK; /start menampilkan petunjuk awal.
+[2026-10-22 11:18:04] Tekan Ctrl+C untuk menghentikan bot.
+[2026-10-22 11:18:39] Launcher aktif. PHP: C:\laragon\bin\php\php-8.4.12-nts-Win32-vs17-x64\php.exe
+[2026-10-22 11:18:39] MySQL lokal tersedia. Memulai listener Telegram.
+[2026-10-22 11:18:39] Menjalankan bot_listener.php.
+[2026-10-22 11:18:39] Bot listener aktif.
+[2026-10-22 11:18:39] Kirim /registrasi untuk mendaftarkan NIK; /start menampilkan petunjuk awal.
+[2026-10-22 11:18:39] Tekan Ctrl+C untuk menghentikan bot.
+[2026-10-22 11:18:41] Update 135909482 selesai diproses.
+[2026-10-22 11:18:58] Update 135909483 selesai diproses.
+[2026-10-22 11:19:28] Update 135909484 selesai diproses.
+[2026-10-22 11:19:54] Update 135909485 selesai diproses.
+[2026-10-22 11:20:56] Launcher aktif. PHP: C:\laragon\bin\php\php-8.4.12-nts-Win32-vs17-x64\php.exe
+[2026-10-22 11:20:56] MySQL lokal tersedia. Memulai listener Telegram.
+[2026-10-22 11:20:56] Menjalankan bot_listener.php.
+[2026-10-22 11:20:56] Bot listener aktif.
+[2026-10-22 11:20:56] Kirim /registrasi untuk memulai; /start juga tersedia.
+[2026-10-22 11:20:56] Tekan Ctrl+C untuk menghentikan bot.
+[2026-10-22 11:21:11] Launcher aktif. PHP: C:\laragon\bin\php\php-8.4.12-nts-Win32-vs17-x64\php.exe
+[2026-10-22 11:21:11] MySQL lokal tersedia. Memulai listener Telegram.
+[2026-10-22 11:21:11] Menjalankan bot_listener.php.
+[2026-10-22 11:21:11] Bot listener aktif.
+[2026-10-22 11:21:11] Kirim /registrasi untuk memulai; /start juga tersedia.
+[2026-10-22 11:21:11] Tekan Ctrl+C untuk menghentikan bot.
+[2026-10-22 11:21:17] Update 135909486 selesai diproses.
+[2026-10-22 11:21:28] Update 135909487 selesai diproses.
+[2026-10-22 11:21:50] Update 135909488 selesai diproses.
+[2026-10-22 11:32:16] Launcher aktif. PHP: C:\laragon\bin\php\php-8.4.12-nts-Win32-vs17-x64\php.exe
+[2026-10-22 11:32:16] MySQL lokal tersedia. Memulai listener Telegram.
+[2026-10-22 11:32:16] Menjalankan bot_listener.php.
+[2026-10-22 11:32:16] Bot listener aktif.
+[2026-10-22 11:32:16] Kirim /registrasi untuk memulai; /start juga tersedia.
+[2026-10-22 11:32:16] Tekan Ctrl+C untuk menghentikan bot.
+[2026-10-22 11:39:03] Launcher aktif. PHP: C:\laragon\bin\php\php-8.4.12-nts-Win32-vs17-x64\php.exe
+[2026-10-22 11:39:03] MySQL lokal tersedia. Memulai listener Telegram.
+[2026-10-22 11:39:03] Menjalankan bot_listener.php.
+[2026-10-22 11:39:03] Bot listener aktif.
+[2026-10-22 11:39:03] Kirim /registrasi untuk memulai; /start juga tersedia.
+[2026-10-22 11:39:03] Tekan Ctrl+C untuk menghentikan bot.
+[2026-10-22 11:40:32] Update 135909489 selesai diproses.
+[2026-10-22 11:40:36] Update 135909490 selesai diproses.
+[2026-10-22 11:41:04] Update 135909491 selesai diproses.
+[2026-10-22 11:41:16] Update 135909492 selesai diproses.
+[2026-10-22 13:08:54] Koneksi Telegram gagal. Mencoba kembali...
+[2026-10-22 16:05:40] Koneksi Telegram gagal. Mencoba kembali...
+[2026-10-22 16:17:13] Launcher aktif. PHP: C:\laragon\bin\php\php-8.4.12-nts-Win32-vs17-x64\php.exe
+[2026-10-22 16:17:13] URL verifikasi: http://127.0.0.1/telegram-verifikasi/verifikasi_login.php
+[2026-10-22 16:17:13] MySQL lokal tersedia. Memulai listener Telegram.
+[2026-10-22 16:17:13] Menjalankan bot_listener.php.
+[2026-10-22 16:17:13] Bot listener aktif.
+[2026-10-22 16:17:13] Kirim /registrasi untuk memulai; /start juga tersedia.
+[2026-10-22 16:17:13] Tekan Ctrl+C untuk menghentikan bot.
+[2026-10-22 16:19:17] Launcher aktif. PHP: C:\laragon\bin\php\php-8.4.12-nts-Win32-vs17-x64\php.exe
+[2026-10-22 16:19:17] URL verifikasi: http://127.0.0.1/telegram-verifikasi/verifikasi_login.php
+[2026-10-22 16:19:17] MySQL lokal tersedia. Memulai listener Telegram.
+[2026-10-22 16:19:17] Menjalankan bot_listener.php.
+[2026-10-22 16:19:17] Bot listener aktif.
+[2026-10-22 16:19:17] Kirim /registrasi untuk memulai; /start juga tersedia.
+[2026-10-22 16:19:17] Tekan Ctrl+C untuk menghentikan bot.
+[2026-10-22 16:19:42] Launcher aktif. PHP: C:\laragon\bin\php\php-8.4.12-nts-Win32-vs17-x64\php.exe
+[2026-10-22 16:19:42] URL verifikasi: http://127.0.0.1/telegram-verifikasi/verifikasi_login.php
+[2026-10-22 16:19:42] MySQL lokal tersedia. Memulai listener Telegram.
+[2026-10-22 16:19:42] Menjalankan bot_listener.php.
+[2026-10-22 16:19:42] Bot listener aktif.
+[2026-10-22 16:19:42] Kirim /registrasi untuk memulai; /start juga tersedia.
+[2026-10-22 16:19:42] Tekan Ctrl+C untuk menghentikan bot.
+[2026-10-22 16:19:44] Update 135909494 selesai diproses.
+[2026-10-22 16:19:45] Update 135909495 selesai diproses.
+[2026-10-22 16:19:47] Update 135909496 selesai diproses.
+[2026-10-22 16:19:55] Update 135909497 selesai diproses.
+[2026-10-22 16:20:03] Update 135909498 selesai diproses.
+[2026-10-22 16:20:23] Update 135909499 selesai diproses.
+[2026-10-22 16:21:31] Update 135909500 selesai diproses.
+[2026-10-22 16:21:35] Update 135909501 selesai diproses.
+[2026-10-22 16:21:44] Update 135909502 selesai diproses.
+[2026-10-22 16:22:04] Update 135909503 selesai diproses.
+[2026-10-22 16:22:13] Update 135909504 selesai diproses.
+[2026-10-22 16:22:15] Update 135909505 selesai diproses.
+[2026-10-22 16:22:25] Update 135909506 selesai diproses.
+[2026-10-22 16:23:32] Update 135909507 selesai diproses.
+[2026-10-22 16:24:38] Launcher aktif. PHP: C:\laragon\bin\php\php-8.4.12-nts-Win32-vs17-x64\php.exe
+[2026-10-22 16:24:38] URL verifikasi: http://127.0.0.1/telegram-verifikasi/verifikasi_login.php
+[2026-10-22 16:24:38] MySQL lokal tersedia. Memulai listener Telegram.
+[2026-10-22 16:24:38] Menjalankan bot_listener.php.
+[2026-10-22 16:24:38] Bot listener aktif.
+[2026-10-22 16:24:38] Kirim /registrasi untuk memulai; /start juga tersedia.
+[2026-10-22 16:24:38] Tekan Ctrl+C untuk menghentikan bot.
+[2026-10-22 16:25:18] Launcher aktif. PHP: C:\laragon\bin\php\php-8.4.12-nts-Win32-vs17-x64\php.exe
+[2026-10-22 16:25:18] URL verifikasi: http://127.0.0.1/telegram-verifikasi/verifikasi_login.php
+[2026-10-22 16:25:18] MySQL lokal tersedia. Memulai listener Telegram.
+[2026-10-22 16:25:18] Menjalankan bot_listener.php.
+[2026-10-22 16:25:18] Bot listener aktif.
+[2026-10-22 16:25:18] Kirim /registrasi untuk memulai; /start juga tersedia.
+[2026-10-22 16:25:18] Tekan Ctrl+C untuk menghentikan bot.
+[2026-10-22 16:25:53] Launcher aktif. PHP: C:\laragon\bin\php\php-8.4.12-nts-Win32-vs17-x64\php.exe
+[2026-10-22 16:25:53] URL verifikasi: http://127.0.0.1/telegram-verifikasi/verifikasi_login.php
+[2026-10-22 16:25:53] MySQL lokal tersedia. Memulai listener Telegram.
+[2026-10-22 16:25:53] Menjalankan bot_listener.php.
+[2026-10-22 16:25:54] Bot listener aktif.
+[2026-10-22 16:25:54] Kirim /registrasi untuk memulai; /start juga tersedia.
+[2026-10-22 16:25:54] Tekan Ctrl+C untuk menghentikan bot.
+[2026-10-22 16:25:55] Update 135909508 selesai diproses.
+[2026-10-22 16:25:56] Update 135909509 selesai diproses.
+[2026-10-22 16:25:57] Update 135909510 selesai diproses.
+[2026-10-22 16:27:01] Launcher aktif. PHP: C:\laragon\bin\php\php-8.4.12-nts-Win32-vs17-x64\php.exe
+[2026-10-22 16:27:01] URL verifikasi: http://127.0.0.1/telegram-verifikasi/verifikasi_login.php
+[2026-10-22 16:27:02] MySQL lokal tersedia. Memulai listener Telegram.
+[2026-10-22 16:27:02] Menjalankan bot_listener.php.
+[2026-10-22 16:27:02] Bot listener aktif.
+[2026-10-22 16:27:02] Kirim /registrasi untuk memulai; /start juga tersedia.
+[2026-10-22 16:27:02] Tekan Ctrl+C untuk menghentikan bot.
+[2026-10-22 16:27:04] Update 135909511 selesai diproses.
+[2026-10-22 16:27:13] Update 135909512 selesai diproses.
+[2026-10-22 16:27:24] Update 135909513 selesai diproses.
+[2026-10-22 16:39:42] Launcher aktif. PHP: C:\laragon\bin\php\php-8.4.12-nts-Win32-vs17-x64\php.exe
+[2026-10-22 16:39:42] URL verifikasi: http://127.0.0.1/telegram-verifikasi/verifikasi_login.php
+[2026-10-22 16:39:43] MySQL lokal tersedia. Memulai listener Telegram.
+[2026-10-22 16:39:43] Menjalankan bot_listener.php.
+[2026-10-22 16:39:43] Bot listener aktif.
+[2026-10-22 16:39:43] Kirim /registrasi untuk memulai; /start juga tersedia.
+[2026-10-22 16:39:43] Tekan Ctrl+C untuk menghentikan bot.
+[2026-10-22 16:39:45] Update 135909514 selesai diproses.
+[2026-10-22 16:41:19] Launcher aktif. PHP: C:\laragon\bin\php\php-8.4.12-nts-Win32-vs17-x64\php.exe
+[2026-10-22 16:41:19] URL verifikasi: http://127.0.0.1/telegram-verifikasi/verifikasi_login.php
+[2026-10-22 16:41:19] MySQL lokal tersedia. Memulai listener Telegram.
+[2026-10-22 16:41:19] Menjalankan bot_listener.php.
+[2026-10-22 16:41:19] Bot listener aktif.
+[2026-10-22 16:41:19] Kirim /registrasi untuk memulai; /start juga tersedia.
+[2026-10-22 16:41:19] Tekan Ctrl+C untuk menghentikan bot.
+[2026-10-22 16:41:26] Update 135909515 selesai diproses.
+[2026-10-22 16:41:29] Update 135909516 selesai diproses.
+[2026-10-22 16:41:39] Update 135909517 selesai diproses.
+[2026-10-22 23:42:35] Koneksi Telegram gagal. Mencoba kembali...
+[2026-10-23 08:35:18] Launcher aktif. PHP: C:\laragon\bin\php\php-8.4.12-nts-Win32-vs17-x64\php.exe
+[2026-10-23 08:35:18] URL verifikasi: http://127.0.0.1/telegram-verifikasi/verifikasi_login.php
+[2026-10-23 08:37:56] Kirim /registrasi untuk memulai; /start juga tersedia.
+[2026-10-23 08:37:56] Tekan Ctrl+C untuk menghentikan bot.
+[2026-10-23 08:37:57] Telegram API: Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+[2026-10-23 08:37:57] Kemungkinan ada listener lain yang memakai getUpdates. Hentikan proses ganda.
+[2026-10-23 08:37:57] bot_listener.php berhenti dengan exit code 20.
+[2026-10-23 08:37:57] Listener dihentikan karena Telegram melaporkan Conflict. Pastikan hanya satu listener menggunakan getUpdates.
+[2026-10-23 08:37:58] Update 135909518 selesai diproses.
+[2026-10-23 10:29:46] Koneksi Telegram gagal. Mencoba kembali...
+[2026-10-23 13:07:36] Koneksi Telegram gagal. Mencoba kembali...
+[2026-10-23 14:10:44] Koneksi Telegram gagal. Mencoba kembali...
+[2026-10-23 14:11:33] Koneksi Telegram gagal. Mencoba kembali...
+[2026-10-23 14:12:41] Koneksi Telegram gagal. Mencoba kembali...
+[2026-10-23 14:13:39] Koneksi Telegram gagal. Mencoba kembali...
+[2026-10-23 14:32:22] Koneksi Telegram gagal. Mencoba kembali...
+[2026-10-23 14:42:58] Koneksi Telegram gagal. Mencoba kembali...
+[2026-10-23 14:43:21] Koneksi Telegram gagal. Mencoba kembali...
+[2026-10-23 14:44:03] Koneksi Telegram gagal. Mencoba kembali...
+[2026-10-23 14:44:46] Koneksi Telegram gagal. Mencoba kembali...
+[2026-10-23 14:45:54] Koneksi Telegram gagal. Mencoba kembali...
+[2026-10-23 15:43:03] Koneksi Telegram gagal. Mencoba kembali...
+[2026-10-24 01:25:21] Koneksi Telegram gagal. Mencoba kembali...
+[2026-10-24 03:11:21] Koneksi Telegram gagal. Mencoba kembali...
+[2026-10-24 09:17:38] Koneksi Telegram gagal. Mencoba kembali...
+[2026-10-24 22:47:50] Koneksi Telegram gagal. Mencoba kembali...
+[2026-10-25 00:38:28] Koneksi Telegram gagal. Mencoba kembali...
+[2026-10-25 03:03:49] Koneksi Telegram gagal. Mencoba kembali...
+[2026-10-25 09:11:51] Koneksi Telegram gagal. Mencoba kembali...
+[2026-10-25 23:29:55] Koneksi Telegram gagal. Mencoba kembali...
+[2026-10-26 00:56:42] Koneksi Telegram gagal. Mencoba kembali...
+[2026-10-26 03:27:42] Koneksi Telegram gagal. Mencoba kembali...
+[2026-10-26 07:23:54] Koneksi Telegram gagal. Mencoba kembali...
+[2026-10-26 08:37:33] Koneksi Telegram gagal. Mencoba kembali...
+[2026-10-26 10:53:24] Koneksi Telegram gagal. Mencoba kembali...
+[2026-10-26 12:02:42] Koneksi Telegram gagal. Mencoba kembali...
+[2026-10-26 13:11:06] Koneksi Telegram gagal. Mencoba kembali...
+[2026-10-26 16:12:01] Koneksi Telegram gagal. Mencoba kembali...
+[2026-10-27 00:30:26] Koneksi Telegram gagal. Mencoba kembali...
+[2026-10-27 03:05:50] Koneksi Telegram gagal. Mencoba kembali...
+[2026-10-27 06:41:41] Koneksi Telegram gagal. Mencoba kembali...
+[2026-10-27 10:35:07] Koneksi Telegram gagal. Mencoba kembali...
+[2026-10-27 13:09:45] Koneksi Telegram gagal. Mencoba kembali...
+[2026-10-27 16:34:09] Koneksi Telegram gagal. Mencoba kembali...
+[2026-10-28 00:18:57] Koneksi Telegram gagal. Mencoba kembali...
+[2026-10-28 03:21:51] Koneksi Telegram gagal. Mencoba kembali...
+[2026-10-28 10:32:17] Koneksi Telegram gagal. Mencoba kembali...
+[2026-10-28 13:09:02] Koneksi Telegram gagal. Mencoba kembali...
+[2026-10-28 15:24:42] Koneksi Telegram gagal. Mencoba kembali...
+[2026-10-28 22:49:57] Koneksi Telegram gagal. Mencoba kembali...
+[2026-10-29 03:29:59] Koneksi Telegram gagal. Mencoba kembali...
+[2026-10-29 06:44:32] Koneksi Telegram gagal. Mencoba kembali...
+[2026-10-29 08:49:17] Koneksi Telegram gagal. Mencoba kembali...
+[2026-10-29 10:30:20] Koneksi Telegram gagal. Mencoba kembali...
+[2026-10-29 13:04:55] Koneksi Telegram gagal. Mencoba kembali...
+[2026-10-29 15:17:37] Koneksi Telegram gagal. Mencoba kembali...
+[2026-10-29 16:39:08] Koneksi Telegram gagal. Mencoba kembali...
+[2026-10-29 16:47:15] Koneksi Telegram gagal. Mencoba kembali...
+[2026-11-12 08:45:48] Launcher aktif. PHP: C:\laragon\bin\php\php-8.4.12-nts-Win32-vs17-x64\php.exe
+[2026-11-12 08:45:48] URL verifikasi: http://127.0.0.1/telegram-verifikasi/verifikasi_login.php
+[2026-11-12 08:45:48] Launcher aktif. PHP: C:\laragon\bin\php\php-8.4.12-nts-Win32-vs17-x64\php.exe
+[2026-11-12 08:45:48] URL verifikasi: http://127.0.0.1/telegram-verifikasi/verifikasi_login.php
